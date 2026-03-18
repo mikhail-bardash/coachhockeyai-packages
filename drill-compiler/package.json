@@ -1,0 +1,28 @@
+{
+  "name": "@coachhockeyai/drill-compiler",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Compiler: transforms authored DrillSpec into renderer-ready CompiledDrill",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "default": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist", "src"],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@coachhockeyai/drill-schema": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
